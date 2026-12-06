@@ -1,0 +1,5 @@
+[
+  {"id":"runner","name":"Everyday Runner","category":"Footwear","price":3499,"image":"/images/shoes.jpg","description":"A lightweight trainer with a bold finish for everyday walks."},
+  {"id":"pack","name":"Trail Daypack","category":"Bags","price":2599,"image":"/images/bag.jpg","description":"A practical daypack with room for your daily essentials."},
+  {"id":"watch","name":"Minimal Watch","category":"Accessories","price":4899,"image":"/images/watch.jpg","description":"A simple face and clean strap for everyday wear."}
+]
